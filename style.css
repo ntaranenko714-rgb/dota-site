@@ -1,0 +1,342 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white
+    font-family: Arial, sans-serif;
+}
+
+
+.hero {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background:
+    linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.65)
+    ),
+    url("shadowfiend.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.hero h1 {
+    font-size: 80px;
+    color: #ff2020;
+    text-shadow: 0 0 20px red;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 20px;
+    letter-spacing: 5px;
+    color: #ffdede;
+
+    text-shadow:
+        0 0 5px #ff3333,
+        0 0 12px rgba(255, 0, 0, 0.6);
+}
+
+.hero button {
+    margin-top: 35px;
+    padding: 18px 45px;
+
+    background: linear-gradient(135deg, #850000, #d00000);
+    color: white;
+
+    border: 1px solid #ff3333;
+    border-radius: 4px;
+
+    cursor: pointer;
+
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.35);
+
+    transition: 0.3s;
+}
+
+
+.hero button:hover {
+    background: linear-gradient(135deg, #ff0000, #650000);
+
+    box-shadow:
+        0 0 15px red,
+        0 0 35px red,
+        0 0 60px rgba(255, 0, 0, 0.8);
+
+    transform: scale(1.12);
+
+    letter-spacing: 4px;
+}
+
+
+.hero button:hover {
+    background: red;
+    box-shadow: 0 0 30px red;
+    transform: scale(1.1);
+}
+.hero h1 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 80px;
+    color: #ff2020;
+    text-shadow: 0 0 20px red;
+}
+.hero h1 {
+    animation: demonGlow 1s infinite alternate;
+}
+
+@keyframes demonGlow {
+    from {
+        text-shadow: 0 0 10px red;
+    }
+
+    to {
+        text-shadow: 0 0 35px red,
+                     0 0 60px darkred;
+    }
+}
+body {
+    overflow: hidden;
+}
+
+.hero {
+    position: relactive;
+    isolation: isolate;
+}
+
+.hero h1,
+.hero p,
+.hero button {
+    position: relative;
+    z-index: 2;
+}
+.hero p {
+    animation: welcomeGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes welcomeGlow {
+    from {
+        text-shadow: 0 0 5px #ff3333;
+    }
+
+    to {
+        text-shadow:
+            0 0 10px #ff3333,
+            0 0 20px rgba(255, 0, 0, 0.7);
+    }
+}
+.particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.particle {
+    position: absolute;
+    bottom: -20px;
+
+    width: 5px;
+    height: 5px;
+
+    background: #ff2020;
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px red;
+
+    animation: ashRise linear infinite;
+}
+
+@keyframes ashRise {
+    from {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    background: rgba(180, 0, 0, 0.12);
+    filter: blur(100px);
+
+    border-radius: 50%;
+
+    z-index: -1;
+    pointer-events: none;
+
+    animation: demonPulse 4s infinite alternate;
+}
+
+@keyframes demonPulse {
+    from {
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+.hero h1 {
+    animation:
+        demonGlow 1s infinite alternate,
+        fadeIn 2s ease forwards;
+}
+
+.hero p {
+    opacity: 0;
+    animation:
+        welcomeGlow 3s ease-in-out infinite alternate,
+        fadeIn 2s ease 0.7s forwards;
+}
+
+.hero button {
+    opacity: 0;
+    animation: fadeIn 2s ease 1.4s forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero button {
+    animation:
+        fadeIn 2s ease 1.4s forwards,
+        buttonPulse 2s infinite alternate;
+}
+
+@keyframes buttonPulse {
+    from {
+        box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+    }
+
+    to {
+        box-shadow:
+            0 0 20px red,
+            0 0 40px rgba(255, 0, 0, 0.6);
+    }
+}
+
+.hero button:active {
+    transform: scale(0.92);
+
+    box-shadow:
+        0 0 30px red,
+        0 0 70px #ff0000,
+        0 0 100px rgba(255, 0, 0, 0.8);
+}
+
+.hero button {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero button::after {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.4),
+        transparent
+    );
+
+    transition: 0.5s;
+}
+
+.hero button:hover::after {
+    left: 100%;
+}
+
+.pudge {
+    position: fixed;
+    right: 5%;
+    bottom: 5%;
+    height: 30vh;
+    max-width: 20%;
+    object-fit: contain;
+    z-index: 3;
+    pointer-events: none;
+    filter: drop-shadow(0 0 15px red);
+    animation: pudgeFloat 3s ease-in-out infinite;
+}
+
+
+.penis {
+    position: fixed;
+    left: 3%;
+    bottom: 5%;
+    width: 30vh;
+    height: 30vh;
+    object-fit: contain;
+    z-index: 3;
+    pointer-events: none;
+
+    filter:
+        drop-shadow(0 0 8px red)
+        drop-shadow(0 0 18px red)
+        drop-shadow(0 0 30px rgba(255, 0, 0, 0.8));
+
+    animation: penisFloat 3s ease-in-out infinite;
+}
+
+@keyframes penisFloat {
+    0%, 100% {
+        transform: translateY(0);
+        filter: drop-shadow(0 0 10px red);
+    }
+
+    50% {
+        transform: translateY(-12px);
+        filter:
+            drop-shadow(0 0 15px red)
+            drop-shadow(0 0 30px red);
+    }
+}
